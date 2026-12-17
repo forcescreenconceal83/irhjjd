@@ -1,0 +1,9 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+meta:
+  name: Apple OAuth Challenge
+  type: http
+  seq: 5
+
+get:
+  url: http://localhost:5281/api/auth/apple-login
+  auth: none

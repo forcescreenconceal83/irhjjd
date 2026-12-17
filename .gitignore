@@ -1,0 +1,59 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET API build output
+**/bin/
+**/obj/
+**/TestResults/
+artifacts/
+*.rsuser
+*.userprefs
+*.csproj.user
+*.vbproj.user
+*.pdb
+*.cache
+
+# Node.js / Vite web app
+**/node_modules/
+web/dist/
+web/dist-ssr/
+web/build/
+web/.vite/
+web/.cache/
+web/.parcel-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+
+# Android / Gradle mobile app
+mobile/.gradle/
+mobile/**/build/
+mobile/local.properties
+mobile/app/build.gradle.kts
+mobile/.idea/
+mobile/.cxx/
+mobile/**/.externalNativeBuild/
+mobile/captures/
+*.apk
+*.aab

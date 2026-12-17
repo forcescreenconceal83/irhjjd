@@ -1,0 +1,16 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+meta:
+  name: User Login
+  type: http
+  seq: 1
+
+post:
+  url: http://localhost:5281/api/auth/login
+  body: json
+  auth: none
+
+body:json: |
+  {
+    "email": "admin@smartsolar.com",
+    "password": "Admin@123"
+  }

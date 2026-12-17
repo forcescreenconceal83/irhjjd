@@ -1,0 +1,20 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+meta:
+  name: Update Current User
+  type: http
+  seq: 9
+
+put:
+  url: http://localhost:5281/api/users/me
+  body: json
+  auth: bearer
+
+headers: |
+  Authorization: Bearer {{token}}
+
+body:json: |
+  {
+    "firstName": "Updated",
+    "lastName": "Name",
+    "phoneNumber": "0779876543"
+  }

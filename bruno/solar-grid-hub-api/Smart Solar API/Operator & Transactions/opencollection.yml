@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+opencollection: 1.0.0
+
+info:
+  name: Operator & Transactions
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

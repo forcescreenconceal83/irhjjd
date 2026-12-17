@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+meta:
+  name: Deactivate User
+  type: http
+  seq: 11
+
+post:
+  url: http://localhost:5281/api/users/{{userId}}/deactivate
+  auth: bearer
+
+headers: |
+  Authorization: Bearer {{token}}
